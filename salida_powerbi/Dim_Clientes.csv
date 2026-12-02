@@ -1,0 +1,181 @@
+﻿id_cliente,razon_social,rut,rubro,segmento,sla_horas,id_ruta_destino,ciudad_destino,fecha_inicio_contrato,ejecutivo_comercial
+CLI0001,Agrícola Pérez Ltda.,77.705.412-0,Agroindustria,Corporativo,48,RT008,Maullín,2023-12-18,Alex Astudillo Gómez
+CLI0002,Supermercados González SpA,77.597.225-4,Supermercados,Pyme,72,RT004,Llanquihue,2023-08-27,Alex Astudillo Gómez
+CLI0003,Distribuidora Olivares SpA,77.180.810-7,Retail,Pyme,72,RT025,Castro (urbano),2020-07-13,Alex Astudillo Gómez
+CLI0004,Acuícola Opazo SpA,77.732.063-7,Salmonicultura,Pyme,72,RT027,Chonchi,2024-12-03,Axel Cisternas Agurto
+CLI0005,Acuícola Campos EIRL,76.771.257-K,Salmonicultura,Corporativo,48,RT022,Entre Lagos,2020-01-30,Nancy González Pérez
+CLI0006,Droguería Aguilar SpA,77.999.395-7,Farmacias,Pyme,72,RT027,Chonchi,2024-04-30,Axel Cisternas Agurto
+CLI0007,Comercial Paredes SpA,76.928.187-8,Retail,Corporativo,48,RT032,Valdivia (urbano),2019-11-08,Alex Astudillo Gómez
+CLI0008,Forestal Miranda SpA,76.964.091-6,Forestal,Key Account,24,RT036,Paillaco,2020-02-18,Fresia Cancino Cortés
+CLI0009,Minimarket Vásquez Ltda.,77.118.593-2,Supermercados,Key Account,24,RT022,Entre Lagos,2020-08-20,Luciano Carrasco Varela
+CLI0010,Autoservicio Contreras SpA,76.118.426-1,Supermercados,Pyme,72,RT028,Quellón,2022-04-04,Alex Astudillo Gómez
+CLI0011,Ferretería Núñez S.A.,76.859.294-2,Construcción,Pyme,72,RT004,Llanquihue,2019-04-17,Axel Cisternas Agurto
+CLI0012,Distribuidora Morales EIRL,77.678.616-0,Retail,Corporativo,48,RT032,Valdivia (urbano),2023-04-19,Nancy González Pérez
+CLI0013,Turismo Leiva EIRL,76.062.721-6,Turismo,Corporativo,48,RT002,Alerce,2025-05-21,Axel Cisternas Agurto
+CLI0014,Farmacias Gómez S.A.,76.141.730-4,Farmacias,Pyme,72,RT001,Puerto Montt (urbano),2019-06-07,Nancy González Pérez
+CLI0015,Autoservicio Choque Ltda.,76.907.351-5,Supermercados,Corporativo,48,RT026,Dalcahue,2022-08-31,Héctor Ruiz Núñez
+CLI0016,Distribuidora Bascuñán S.A.,76.760.133-6,Retail,Corporativo,48,RT003,Puerto Varas,2021-04-10,Héctor Ruiz Núñez
+CLI0017,Supermercados González S.A.,77.509.358-7,Supermercados,Key Account,24,RT002,Alerce,2025-04-26,Luciano Carrasco Varela
+CLI0018,Comercial Gómez EIRL,76.019.202-3,Retail,Corporativo,48,RT002,Alerce,2020-12-14,Nancy González Pérez
+CLI0019,Acuícola Gaete S.A.,76.472.919-6,Salmonicultura,Pyme,72,RT018,Osorno (urbano),2021-12-01,Nancy González Pérez
+CLI0020,Materiales Rubio EIRL,77.260.728-8,Construcción,Corporativo,48,RT007,Fresia,2022-11-30,Fresia Cancino Cortés
+CLI0021,Salmones Briones EIRL,76.830.181-6,Salmonicultura,Pyme,72,RT018,Osorno (urbano),2024-07-23,Alex Astudillo Gómez
+CLI0022,Hotelera Belmar SpA,77.125.794-1,Turismo,Corporativo,48,RT020,Río Negro,2024-10-02,Luciano Carrasco Varela
+CLI0023,Clínica Carrera SpA,76.454.072-7,Salud,Pyme,72,RT001,Puerto Montt (urbano),2019-03-17,Alex Astudillo Gómez
+CLI0024,Aserradero Ahumada EIRL,77.975.886-9,Forestal,Pyme,72,RT002,Alerce,2021-02-15,Nancy González Pérez
+CLI0025,Salmones Ormeño Ltda.,76.291.937-0,Salmonicultura,Pyme,72,RT022,Entre Lagos,2025-10-11,Axel Cisternas Agurto
+CLI0026,Farmacias Barros Ltda.,77.308.413-0,Farmacias,Pyme,72,RT012,Chaitén,2023-05-09,Axel Cisternas Agurto
+CLI0027,Comercial Vásquez Ltda.,77.425.365-3,Retail,Corporativo,48,RT019,Purranque,2023-04-07,Axel Cisternas Agurto
+CLI0028,Droguería Medina Ltda.,76.905.802-8,Farmacias,Pyme,72,RT008,Maullín,2020-03-17,Nancy González Pérez
+CLI0029,Tiendas Riveros EIRL,76.175.301-0,Retail,Pyme,72,RT030,Achao,2019-09-26,Nancy González Pérez
+CLI0030,Supermercados Bustos Ltda.,76.745.681-6,Supermercados,Pyme,72,RT018,Osorno (urbano),2022-03-02,Nancy González Pérez
+CLI0031,Autoservicio Pavez EIRL,76.448.975-6,Supermercados,Pyme,72,RT002,Alerce,2025-04-12,Nancy González Pérez
+CLI0032,Maderas Godoy S.A.,77.970.331-2,Forestal,Pyme,72,RT018,Osorno (urbano),2020-05-09,Nancy González Pérez
+CLI0033,Comercial Guerra SpA,76.620.551-8,Retail,Pyme,72,RT013,Futaleufú,2024-01-31,Nancy González Pérez
+CLI0034,Droguería Villalobos Ltda.,77.435.046-2,Farmacias,Pyme,72,RT027,Chonchi,2021-06-03,Axel Cisternas Agurto
+CLI0035,Forestal Acuña Ltda.,77.205.276-6,Forestal,Pyme,72,RT025,Castro (urbano),2020-11-04,Alex Astudillo Gómez
+CLI0036,Farmacias Cabrera S.A.,76.170.314-5,Farmacias,Pyme,72,RT033,Mariquina,2020-12-18,Alex Astudillo Gómez
+CLI0037,Acuícola Arriagada SpA,77.162.891-5,Salmonicultura,Pyme,72,RT031,Queilén,2023-05-09,Nancy González Pérez
+CLI0038,Comercial Cifuentes S.A.,77.506.509-5,Retail,Corporativo,48,RT033,Mariquina,2021-09-10,Alex Astudillo Gómez
+CLI0039,Distribuidora Henríquez EIRL,76.416.811-9,Retail,Pyme,72,RT025,Castro (urbano),2023-06-05,Alex Astudillo Gómez
+CLI0040,Frutícola Díaz SpA,76.232.558-6,Agroindustria,Corporativo,48,RT026,Dalcahue,2025-01-21,Nancy González Pérez
+CLI0041,Salmones Mardones EIRL,76.240.157-6,Salmonicultura,Key Account,24,RT018,Osorno (urbano),2019-05-03,Luciano Carrasco Varela
+CLI0042,Ferretería Escobar S.A.,76.916.090-6,Construcción,Pyme,72,RT030,Achao,2019-10-04,Nancy González Pérez
+CLI0043,Ferretería Ríos S.A.,77.853.645-5,Construcción,Pyme,72,RT003,Puerto Varas,2023-01-10,Nancy González Pérez
+CLI0044,Frutícola Ortiz EIRL,76.316.370-9,Agroindustria,Pyme,72,RT033,Mariquina,2019-07-22,Héctor Ruiz Núñez
+CLI0045,Constructora Gajardo Ltda.,77.202.548-3,Construcción,Corporativo,48,RT027,Chonchi,2021-04-02,Luciano Carrasco Varela
+CLI0046,Tiendas Águila SpA,77.882.979-7,Retail,Pyme,72,RT039,Corral,2022-12-20,Fresia Cancino Cortés
+CLI0047,Centro Médico Bustos Ltda.,77.550.706-3,Salud,Pyme,72,RT035,Los Lagos,2021-12-04,Alex Astudillo Gómez
+CLI0048,Comercial Hidalgo Ltda.,76.096.891-9,Retail,Corporativo,48,RT018,Osorno (urbano),2023-10-03,Luciano Carrasco Varela
+CLI0049,Constructora Vidal SpA,76.278.346-0,Construcción,Pyme,72,RT006,Los Muermos,2024-09-03,Fresia Cancino Cortés
+CLI0050,Aserradero Bahamondes SpA,77.478.180-3,Forestal,Pyme,72,RT018,Osorno (urbano),2024-11-29,Héctor Ruiz Núñez
+CLI0051,Frutícola Ruiz Ltda.,76.347.405-4,Agroindustria,Corporativo,48,RT025,Castro (urbano),2022-06-14,Luciano Carrasco Varela
+CLI0052,Acuícola Bustamante SpA,77.549.683-5,Salmonicultura,Pyme,72,RT002,Alerce,2021-10-28,Luciano Carrasco Varela
+CLI0053,Ferretería Rojas SpA,76.258.056-K,Construcción,Pyme,72,RT032,Valdivia (urbano),2024-06-24,Axel Cisternas Agurto
+CLI0054,Cultivos Marinos Castillo EIRL,77.830.388-4,Salmonicultura,Corporativo,48,RT032,Valdivia (urbano),2021-11-06,Héctor Ruiz Núñez
+CLI0055,Maderas Reyes EIRL,77.250.336-9,Forestal,Pyme,72,RT018,Osorno (urbano),2019-06-18,Nancy González Pérez
+CLI0056,Distribuidora San Martín SpA,76.859.000-1,Retail,Pyme,72,RT001,Puerto Montt (urbano),2019-02-25,Héctor Ruiz Núñez
+CLI0057,Turismo Meneses S.A.,77.317.258-7,Turismo,Corporativo,48,RT032,Valdivia (urbano),2025-06-20,Nancy González Pérez
+CLI0058,Frutícola Valenzuela SpA,77.435.935-4,Agroindustria,Pyme,72,RT032,Valdivia (urbano),2024-01-22,Fresia Cancino Cortés
+CLI0059,Forestal Torres EIRL,76.651.451-0,Forestal,Pyme,72,RT032,Valdivia (urbano),2021-03-29,Nancy González Pérez
+CLI0060,Distribuidora Riveros SpA,76.132.020-3,Retail,Corporativo,48,RT026,Dalcahue,2021-09-26,Luciano Carrasco Varela
+CLI0061,Distribuidora Alarcón SpA,76.171.774-K,Retail,Pyme,72,RT030,Achao,2019-07-21,Luciano Carrasco Varela
+CLI0062,Farmacias Correa EIRL,76.212.342-8,Farmacias,Pyme,72,RT005,Frutillar,2020-08-03,Axel Cisternas Agurto
+CLI0063,Clínica Benavides SpA,77.074.289-7,Salud,Key Account,24,RT039,Corral,2024-01-01,Axel Cisternas Agurto
+CLI0064,Comercial Espinoza EIRL,76.151.860-7,Retail,Key Account,24,RT029,Quemchi,2024-03-22,Luciano Carrasco Varela
+CLI0065,Autoservicio Estay Ltda.,76.529.899-7,Supermercados,Pyme,72,RT016,Castro (troncal),2019-01-10,Fresia Cancino Cortés
+CLI0066,Distribuidora Díaz S.A.,77.411.500-5,Retail,Corporativo,48,RT002,Alerce,2025-08-03,Héctor Ruiz Núñez
+CLI0067,Turismo Carrera EIRL,77.106.070-6,Turismo,Pyme,72,RT031,Queilén,2023-06-17,Fresia Cancino Cortés
+CLI0068,Cabañas Leiva Ltda.,77.945.849-0,Turismo,Pyme,72,RT007,Fresia,2023-01-14,Alex Astudillo Gómez
+CLI0069,Comercial Hernández S.A.,77.119.152-5,Retail,Key Account,24,RT025,Castro (urbano),2020-09-28,Luciano Carrasco Varela
+CLI0070,Acuícola Arias S.A.,76.368.679-5,Salmonicultura,Pyme,72,RT027,Chonchi,2024-10-15,Héctor Ruiz Núñez
+CLI0071,Aserradero Torres S.A.,77.990.697-3,Forestal,Pyme,72,RT002,Alerce,2022-10-20,Fresia Cancino Cortés
+CLI0072,Cultivos Marinos Soto Ltda.,76.201.889-6,Salmonicultura,Pyme,72,RT021,San Pablo,2020-09-19,Axel Cisternas Agurto
+CLI0073,Centro Médico Bruna S.A.,76.036.325-1,Salud,Corporativo,48,RT032,Valdivia (urbano),2025-06-28,Axel Cisternas Agurto
+CLI0074,Materiales Pérez EIRL,77.701.547-8,Construcción,Pyme,72,RT001,Puerto Montt (urbano),2023-01-05,Fresia Cancino Cortés
+CLI0075,Cultivos Marinos Vásquez SpA,76.482.992-1,Salmonicultura,Pyme,72,RT025,Castro (urbano),2020-09-05,Fresia Cancino Cortés
+CLI0076,Acuícola Pizarro EIRL,77.175.593-3,Salmonicultura,Corporativo,48,RT021,San Pablo,2022-09-16,Nancy González Pérez
+CLI0077,Supermercados Zapata S.A.,76.307.559-1,Supermercados,Pyme,72,RT020,Río Negro,2024-07-24,Luciano Carrasco Varela
+CLI0078,Salmones Véliz Ltda.,77.369.438-9,Salmonicultura,Pyme,72,RT027,Chonchi,2025-07-20,Fresia Cancino Cortés
+CLI0079,Hotelera Cabrera Ltda.,77.051.851-2,Turismo,Corporativo,48,RT026,Dalcahue,2025-06-28,Héctor Ruiz Núñez
+CLI0080,Aserradero Jaramillo Ltda.,77.117.250-4,Forestal,Pyme,72,RT006,Los Muermos,2020-03-03,Héctor Ruiz Núñez
+CLI0081,Agrícola Suárez Ltda.,76.983.324-2,Agroindustria,Pyme,72,RT018,Osorno (urbano),2019-09-17,Héctor Ruiz Núñez
+CLI0082,Maderas Cancino SpA,77.688.408-1,Forestal,Key Account,24,RT001,Puerto Montt (urbano),2020-10-10,Fresia Cancino Cortés
+CLI0083,Autoservicio Torres S.A.,77.599.642-0,Supermercados,Pyme,72,RT018,Osorno (urbano),2021-11-22,Luciano Carrasco Varela
+CLI0084,Comercial Arriagada S.A.,76.346.441-5,Retail,Pyme,72,RT004,Llanquihue,2024-09-21,Nancy González Pérez
+CLI0085,Comercial Contreras S.A.,77.431.693-0,Retail,Corporativo,48,RT032,Valdivia (urbano),2021-11-27,Luciano Carrasco Varela
+CLI0086,Constructora Pardo SpA,77.588.591-2,Construcción,Pyme,72,RT001,Puerto Montt (urbano),2023-05-27,Alex Astudillo Gómez
+CLI0087,Cultivos Marinos Parra SpA,76.366.795-2,Salmonicultura,Pyme,72,RT002,Alerce,2022-12-07,Alex Astudillo Gómez
+CLI0088,Materiales Pérez S.A.,77.806.290-9,Construcción,Pyme,72,RT018,Osorno (urbano),2023-04-28,Fresia Cancino Cortés
+CLI0089,Tiendas Hidalgo EIRL,77.858.063-2,Retail,Pyme,72,RT001,Puerto Montt (urbano),2019-04-26,Axel Cisternas Agurto
+CLI0090,Distribuidora Tapia EIRL,77.700.758-0,Retail,Key Account,24,RT032,Valdivia (urbano),2024-01-04,Fresia Cancino Cortés
+CLI0091,Acuícola Vega S.A.,77.981.916-7,Salmonicultura,Pyme,72,RT032,Valdivia (urbano),2019-09-04,Luciano Carrasco Varela
+CLI0092,Ferretería Sanhueza S.A.,76.920.265-K,Construcción,Key Account,24,RT018,Osorno (urbano),2021-08-30,Nancy González Pérez
+CLI0093,Frutícola Abarca Ltda.,77.878.746-6,Agroindustria,Pyme,72,RT031,Queilén,2022-02-20,Alex Astudillo Gómez
+CLI0094,Aserradero Herrera EIRL,76.674.996-8,Forestal,Corporativo,48,RT036,Paillaco,2020-12-17,Axel Cisternas Agurto
+CLI0095,Centro Médico Alvarado SpA,76.304.793-8,Salud,Key Account,24,RT032,Valdivia (urbano),2020-08-04,Luciano Carrasco Varela
+CLI0096,Ferretería Sánchez EIRL,77.520.143-6,Construcción,Corporativo,48,RT030,Achao,2025-04-23,Axel Cisternas Agurto
+CLI0097,Autoservicio Rojas EIRL,77.326.463-5,Supermercados,Corporativo,48,RT018,Osorno (urbano),2019-04-24,Alex Astudillo Gómez
+CLI0098,Ferretería Sánchez EIRL,77.234.676-K,Construcción,Pyme,72,RT007,Fresia,2021-02-13,Axel Cisternas Agurto
+CLI0099,Minimarket Yáñez Ltda.,76.795.409-3,Supermercados,Corporativo,48,RT032,Valdivia (urbano),2022-07-21,Fresia Cancino Cortés
+CLI0100,Comercial Riquelme S.A.,77.107.888-5,Retail,Corporativo,48,RT021,San Pablo,2023-05-22,Alex Astudillo Gómez
+CLI0101,Comercial Chacón S.A.,77.695.829-8,Retail,Pyme,72,RT023,Puerto Octay,2021-08-05,Luciano Carrasco Varela
+CLI0102,Comercial Reyes Ltda.,77.352.106-9,Retail,Pyme,72,RT003,Puerto Varas,2022-11-23,Fresia Cancino Cortés
+CLI0103,Constructora Osorio SpA,76.121.211-7,Construcción,Key Account,24,RT026,Dalcahue,2022-01-27,Fresia Cancino Cortés
+CLI0104,Clínica Ibarra Ltda.,76.416.776-7,Salud,Pyme,72,RT018,Osorno (urbano),2022-01-28,Fresia Cancino Cortés
+CLI0105,Agrícola Pérez SpA,76.622.859-3,Agroindustria,Corporativo,48,RT002,Alerce,2021-04-04,Héctor Ruiz Núñez
+CLI0106,Materiales González Ltda.,77.149.248-7,Construcción,Pyme,72,RT027,Chonchi,2020-11-11,Alex Astudillo Gómez
+CLI0107,Acuícola Galaz S.A.,77.094.201-2,Salmonicultura,Corporativo,48,RT025,Castro (urbano),2024-12-30,Luciano Carrasco Varela
+CLI0108,Aserradero Cartes EIRL,76.409.930-3,Forestal,Pyme,72,RT018,Osorno (urbano),2020-07-13,Luciano Carrasco Varela
+CLI0109,Forestal Cáceres SpA,76.162.277-3,Forestal,Corporativo,48,RT037,Panguipulli,2019-04-28,Axel Cisternas Agurto
+CLI0110,Salmones González EIRL,76.654.930-6,Salmonicultura,Key Account,24,RT018,Osorno (urbano),2024-01-19,Nancy González Pérez
+CLI0111,Cultivos Marinos Matus SpA,77.193.706-3,Salmonicultura,Pyme,72,RT001,Puerto Montt (urbano),2024-03-08,Fresia Cancino Cortés
+CLI0112,Supermercados Ojeda S.A.,76.356.193-3,Supermercados,Pyme,72,RT032,Valdivia (urbano),2023-08-02,Nancy González Pérez
+CLI0113,Ferretería Méndez SpA,76.482.295-1,Construcción,Corporativo,48,RT025,Castro (urbano),2025-01-13,Nancy González Pérez
+CLI0114,Clínica García S.A.,77.059.420-0,Salud,Pyme,72,RT002,Alerce,2023-08-14,Axel Cisternas Agurto
+CLI0115,Cultivos Marinos Contreras Ltda.,76.210.083-5,Salmonicultura,Corporativo,48,RT025,Castro (urbano),2025-08-03,Alex Astudillo Gómez
+CLI0116,Acuícola Zambrano EIRL,77.356.308-K,Salmonicultura,Pyme,72,RT032,Valdivia (urbano),2019-05-24,Axel Cisternas Agurto
+CLI0117,Cultivos Marinos Pérez SpA,76.458.859-2,Salmonicultura,Pyme,72,RT027,Chonchi,2024-03-01,Héctor Ruiz Núñez
+CLI0118,Forestal Briceño Ltda.,76.599.124-2,Forestal,Corporativo,48,RT009,Calbuco,2021-03-06,Axel Cisternas Agurto
+CLI0119,Tiendas Pérez EIRL,77.575.980-1,Retail,Corporativo,48,RT001,Puerto Montt (urbano),2023-07-31,Fresia Cancino Cortés
+CLI0120,Frutícola Ramírez EIRL,76.126.471-0,Agroindustria,Corporativo,48,RT009,Calbuco,2019-03-20,Alex Astudillo Gómez
+CLI0121,Farmacias Córdova SpA,77.044.534-5,Farmacias,Corporativo,48,RT003,Puerto Varas,2021-11-11,Nancy González Pérez
+CLI0122,Tiendas Marín SpA,77.194.035-8,Retail,Pyme,72,RT007,Fresia,2022-04-26,Alex Astudillo Gómez
+CLI0123,Droguería Rebolledo Ltda.,77.772.164-K,Farmacias,Pyme,72,RT001,Puerto Montt (urbano),2020-02-03,Luciano Carrasco Varela
+CLI0124,Autoservicio San Martín EIRL,76.936.386-6,Supermercados,Key Account,24,RT025,Castro (urbano),2022-10-20,Nancy González Pérez
+CLI0125,Minimarket Pavez SpA,77.018.349-9,Supermercados,Pyme,72,RT031,Queilén,2025-03-24,Nancy González Pérez
+CLI0126,Cabañas Sierra SpA,76.504.538-K,Turismo,Key Account,24,RT037,Panguipulli,2023-11-20,Luciano Carrasco Varela
+CLI0127,Salmones Vera EIRL,77.791.323-9,Salmonicultura,Pyme,72,RT032,Valdivia (urbano),2019-12-05,Luciano Carrasco Varela
+CLI0128,Acuícola González SpA,77.054.230-8,Salmonicultura,Corporativo,48,RT006,Los Muermos,2021-01-04,Axel Cisternas Agurto
+CLI0129,Acuícola Alegría EIRL,76.925.020-4,Salmonicultura,Corporativo,48,RT019,Purranque,2022-10-18,Nancy González Pérez
+CLI0130,Lácteos Vargas SpA,77.862.168-1,Agroindustria,Pyme,72,RT001,Puerto Montt (urbano),2025-07-12,Héctor Ruiz Núñez
+CLI0131,Minimarket Contreras S.A.,77.457.742-4,Supermercados,Corporativo,48,RT020,Río Negro,2021-06-13,Nancy González Pérez
+CLI0132,Cultivos Marinos Araya S.A.,77.047.064-1,Salmonicultura,Key Account,24,RT018,Osorno (urbano),2021-06-06,Nancy González Pérez
+CLI0133,Salmones Bahamonde EIRL,77.685.901-K,Salmonicultura,Pyme,72,RT037,Panguipulli,2019-08-04,Héctor Ruiz Núñez
+CLI0134,Aserradero Bobadilla Ltda.,77.254.774-9,Forestal,Pyme,72,RT001,Puerto Montt (urbano),2019-04-03,Alex Astudillo Gómez
+CLI0135,Acuícola Sepúlveda EIRL,77.627.778-9,Salmonicultura,Corporativo,48,RT011,Hornopirén,2020-02-09,Alex Astudillo Gómez
+CLI0136,Lácteos Canales Ltda.,76.401.425-1,Agroindustria,Key Account,24,RT001,Puerto Montt (urbano),2024-05-21,Héctor Ruiz Núñez
+CLI0137,Distribuidora Mamani Ltda.,77.017.230-6,Retail,Pyme,72,RT012,Chaitén,2024-10-27,Alex Astudillo Gómez
+CLI0138,Droguería Sandoval SpA,77.294.659-7,Farmacias,Corporativo,48,RT015,Valdivia (troncal),2023-07-05,Fresia Cancino Cortés
+CLI0139,Clínica Henríquez EIRL,77.327.311-1,Salud,Pyme,72,RT038,Futrono,2021-11-22,Alex Astudillo Gómez
+CLI0140,Comercial Espinoza EIRL,77.412.619-8,Retail,Key Account,24,RT025,Castro (urbano),2025-06-13,Héctor Ruiz Núñez
+CLI0141,Ferretería Salazar Ltda.,77.228.941-3,Construcción,Corporativo,48,RT027,Chonchi,2021-02-04,Héctor Ruiz Núñez
+CLI0142,Materiales Figueroa Ltda.,76.378.235-2,Construcción,Pyme,72,RT030,Achao,2025-09-25,Axel Cisternas Agurto
+CLI0143,Tiendas Espinoza EIRL,77.216.655-9,Retail,Pyme,72,RT026,Dalcahue,2024-06-18,Héctor Ruiz Núñez
+CLI0144,Acuícola Urrutia EIRL,76.373.332-7,Salmonicultura,Corporativo,48,RT018,Osorno (urbano),2020-02-17,Nancy González Pérez
+CLI0145,Comercial Fernández EIRL,77.968.952-2,Retail,Corporativo,48,RT002,Alerce,2023-11-02,Axel Cisternas Agurto
+CLI0146,Distribuidora Moncada SpA,76.364.050-7,Retail,Key Account,24,RT034,Lanco,2023-01-22,Héctor Ruiz Núñez
+CLI0147,Materiales Torres S.A.,77.619.786-6,Construcción,Corporativo,48,RT035,Los Lagos,2019-09-22,Nancy González Pérez
+CLI0148,Salmones Díaz S.A.,77.471.730-7,Salmonicultura,Pyme,72,RT022,Entre Lagos,2021-05-01,Fresia Cancino Cortés
+CLI0149,Supermercados Núñez SpA,76.886.565-5,Supermercados,Pyme,72,RT018,Osorno (urbano),2024-08-18,Luciano Carrasco Varela
+CLI0150,Materiales Toro EIRL,77.120.442-2,Construcción,Pyme,72,RT012,Chaitén,2024-03-12,Fresia Cancino Cortés
+CLI0151,Tiendas Sánchez SpA,77.678.845-7,Retail,Pyme,72,RT021,San Pablo,2025-06-27,Fresia Cancino Cortés
+CLI0152,Comercial Moya Ltda.,76.419.165-K,Retail,Key Account,24,RT032,Valdivia (urbano),2019-08-23,Luciano Carrasco Varela
+CLI0153,Frutícola Sánchez S.A.,77.943.598-9,Agroindustria,Corporativo,48,RT029,Quemchi,2023-12-04,Nancy González Pérez
+CLI0154,Agrícola Díaz SpA,76.259.853-1,Agroindustria,Pyme,72,RT018,Osorno (urbano),2022-04-16,Axel Cisternas Agurto
+CLI0155,Materiales Galdames Ltda.,77.960.038-6,Construcción,Corporativo,48,RT032,Valdivia (urbano),2022-06-24,Alex Astudillo Gómez
+CLI0156,Autoservicio Espinoza Ltda.,77.894.889-3,Supermercados,Corporativo,48,RT032,Valdivia (urbano),2023-11-07,Fresia Cancino Cortés
+CLI0157,Comercial Quispe Ltda.,76.515.199-6,Retail,Pyme,72,RT018,Osorno (urbano),2025-06-15,Nancy González Pérez
+CLI0158,Agrícola Beltrán S.A.,76.131.189-1,Agroindustria,Corporativo,48,RT024,La Unión,2024-12-28,Alex Astudillo Gómez
+CLI0159,Comercial García S.A.,76.974.441-K,Retail,Corporativo,48,RT032,Valdivia (urbano),2024-08-31,Nancy González Pérez
+CLI0160,Cultivos Marinos Cabrera SpA,76.548.828-1,Salmonicultura,Key Account,24,RT023,Puerto Octay,2023-01-26,Axel Cisternas Agurto
+CLI0161,Salmones Castillo EIRL,76.642.495-3,Salmonicultura,Pyme,72,RT008,Maullín,2022-04-01,Axel Cisternas Agurto
+CLI0162,Droguería Ferrada SpA,76.545.335-6,Farmacias,Pyme,72,RT032,Valdivia (urbano),2020-04-24,Axel Cisternas Agurto
+CLI0163,Centro Médico Salgado Ltda.,76.750.590-6,Salud,Pyme,72,RT030,Achao,2020-07-28,Axel Cisternas Agurto
+CLI0164,Tiendas Figueroa SpA,77.519.087-6,Retail,Pyme,72,RT008,Maullín,2024-11-19,Fresia Cancino Cortés
+CLI0165,Cultivos Marinos Guerrero S.A.,77.283.942-1,Salmonicultura,Corporativo,48,RT006,Los Muermos,2021-07-22,Axel Cisternas Agurto
+CLI0166,Ferretería Parraguez S.A.,77.185.507-5,Construcción,Corporativo,48,RT025,Castro (urbano),2021-03-23,Axel Cisternas Agurto
+CLI0167,Clínica Arellano S.A.,77.406.682-9,Salud,Pyme,72,RT003,Puerto Varas,2024-01-29,Axel Cisternas Agurto
+CLI0168,Maderas Escalona EIRL,76.125.919-9,Forestal,Pyme,72,RT036,Paillaco,2021-07-29,Héctor Ruiz Núñez
+CLI0169,Farmacias Leiva SpA,76.057.419-8,Farmacias,Pyme,72,RT021,San Pablo,2021-01-22,Nancy González Pérez
+CLI0170,Agrícola Torres S.A.,76.364.267-4,Agroindustria,Pyme,72,RT004,Llanquihue,2025-09-29,Luciano Carrasco Varela
+CLI0171,Tiendas Acuña SpA,76.200.410-0,Retail,Pyme,72,RT018,Osorno (urbano),2020-11-11,Axel Cisternas Agurto
+CLI0172,Salmones Farías EIRL,77.871.840-5,Salmonicultura,Pyme,72,RT033,Mariquina,2022-09-19,Héctor Ruiz Núñez
+CLI0173,Autoservicio Barrios Ltda.,76.546.978-3,Supermercados,Key Account,24,RT001,Puerto Montt (urbano),2025-03-22,Luciano Carrasco Varela
+CLI0174,Distribuidora López S.A.,77.435.254-6,Retail,Key Account,24,RT032,Valdivia (urbano),2021-02-14,Axel Cisternas Agurto
+CLI0175,Lácteos Acosta S.A.,77.178.692-8,Agroindustria,Pyme,72,RT025,Castro (urbano),2021-03-15,Alex Astudillo Gómez
+CLI0176,Frutícola Castillo Ltda.,77.797.324-K,Agroindustria,Pyme,72,RT007,Fresia,2020-01-13,Axel Cisternas Agurto
+CLI0177,Centro Médico Aranda Ltda.,76.952.568-8,Salud,Pyme,72,RT026,Dalcahue,2020-06-13,Fresia Cancino Cortés
+CLI0178,Salmones Prado SpA,76.160.647-6,Salmonicultura,Pyme,72,RT029,Quemchi,2021-05-20,Héctor Ruiz Núñez
+CLI0179,Distribuidora Pastén EIRL,77.980.192-6,Retail,Pyme,72,RT010,Ancud,2019-01-22,Axel Cisternas Agurto
+CLI0180,Cultivos Marinos Baeza S.A.,77.122.089-4,Salmonicultura,Pyme,72,RT005,Frutillar,2020-08-24,Nancy González Pérez

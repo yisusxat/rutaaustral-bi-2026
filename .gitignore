@@ -1,0 +1,15 @@
+# Massive generated datasets (>100 MB, exceed GitHub hard limit; regenerate via EVT.ipynb)
+salida_powerbi/Dataset_Maestro_RutaAustral.csv
+salida_powerbi/Fact_Envios.csv
+salida_powerbi.zip
+
+# Dependencies & build/cache artifacts
+node_modules/
+.cf/
+.cloudflare/
+.wrangler/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

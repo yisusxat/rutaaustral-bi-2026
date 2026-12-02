@@ -1,0 +1,5 @@
+﻿id_bodega,nombre_bodega,ciudad,region,superficie_m2,tipo,jefe_bodega
+BOD01,CD Puerto Montt,Puerto Montt,Los Lagos,12000,Centro de distribución,Miguel Arellano Orellana
+BOD02,Hub Osorno,Osorno,Los Lagos,3500,Hub regional,René González Hernández
+BOD03,Hub Castro,Castro,Los Lagos,2500,Hub regional,Emma Flores Santibáñez
+BOD04,Hub Valdivia,Valdivia,Los Ríos,3000,Hub regional,Aquiles Mella Véliz

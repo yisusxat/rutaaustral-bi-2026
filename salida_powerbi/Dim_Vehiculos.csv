@@ -1,0 +1,49 @@
+﻿patente,tipo_vehiculo,marca,modelo,anio,capacidad_carga_kg,volumen_util_m3,rendimiento_km_lt,combustible,autonomia_km,refrigerado,id_bodega_base,odometro_km,fecha_ultima_mantencion,estado_operativo,antiguedad_anios
+BKVY-80,Tracto-camión con rampla,Scania,R450,2013,26400,90,2.5,Diésel,,False,BOD01,772645,2026-09-08,Operativo,13
+BSZP-69,Tracto-camión con rampla,Volvo,FH 460,2016,25700,90,2.4,Diésel,,False,BOD01,776695,2026-11-01,En mantención,10
+JWHL-91,Tracto-camión con rampla,Volvo,FH 460,2013,27900,90,2.1,Diésel,,False,BOD01,987025,2026-07-26,Operativo,13
+XKCG-22,Camión simple,Volvo,VM 270,2020,9900,45,4.5,Diésel,,False,BOD01,424463,2026-08-03,Operativo,6
+TWVZ-67,Camión simple,Mercedes-Benz,Atego 1726,2017,11900,45,3.9,Diésel,,False,BOD01,458166,2026-12-10,Operativo,9
+FLFY-51,Camión simple,Mercedes-Benz,Atego 1726,2025,8000,45,5.3,Diésel,,False,BOD01,70053,2026-07-20,Operativo,1
+DCZP-31,Camión simple,Volvo,VM 270,2022,10700,45,4.4,Diésel,,False,BOD01,237730,2026-11-01,En mantención,4
+GJKD-10,Camión simple,Volkswagen,Delivery 11.180,2017,8500,45,4.0,Diésel,,False,BOD01,838422,2026-10-24,En mantención,9
+VYDK-52,Camión 3/4,Hyundai,HD78,2023,5300,22,7.3,Diésel,,False,BOD01,269013,2026-11-13,Operativo,3
+DDHK-22,Camión 3/4,Chevrolet,NPR,2015,5400,22,6.1,Diésel,,True,BOD01,463887,2026-10-03,En mantención,11
+HZYB-68,Camión 3/4,JAC,1063,2023,4900,22,7.4,Diésel,,False,BOD01,184180,2026-10-05,Operativo,3
+KYRD-68,Camión 3/4,Chevrolet,NPR,2019,5000,22,7.1,Diésel,,False,BOD01,488400,2026-08-19,Operativo,7
+VWZG-15,Camión 3/4,JAC,1063,2012,4800,22,7.0,Diésel,,True,BOD01,1155679,2026-12-20,Operativo,14
+PGTL-23,Camión 3/4,Chevrolet,NPR,2018,4100,22,7.6,Diésel,,False,BOD01,413703,2026-08-24,Operativo,8
+CJDZ-30,Camión 3/4,Mitsubishi,Canter,2024,5100,22,8.0,Diésel,,False,BOD01,91380,2026-11-17,Operativo,2
+CBWV-29,Furgón,Maxus,eDeliver 9,2024,1400,9,,Eléctrico,280.0,True,BOD01,625982,2026-08-14,En mantención,2
+VCFK-56,Furgón,Maxus,eDeliver 9,2024,1500,9,,Eléctrico,280.0,False,BOD01,381997,2026-08-03,Operativo,2
+CXRV-60,Furgón,Fiat,Ducato,2023,1400,9,11.5,Diésel,,False,BOD01,226331,2026-09-30,Operativo,3
+BGZF-87,Furgón,Peugeot,Boxer,2015,1200,9,9.3,Diésel,,True,BOD01,821893,2026-11-07,En mantención,11
+JWVS-88,Furgón,Mercedes-Benz,Sprinter,2013,1300,9,9.5,Diésel,,False,BOD01,673596,2026-08-20,Operativo,13
+GJPC-77,Furgón,Fiat,Ducato,2020,1400,9,10.4,Diésel,,False,BOD01,384676,2026-06-16,En mantención,6
+GYFL-19,Furgón,Peugeot,Boxer,2019,1400,9,10.1,Diésel,,True,BOD01,505807,2026-10-27,Operativo,7
+JLZZ-86,Furgón,Fiat,Ducato,2021,1400,9,11.6,Diésel,,False,BOD01,206316,2026-08-06,En mantención,5
+PFSJ-49,Furgón,Peugeot,Boxer,2022,1500,9,10.0,Diésel,,False,BOD01,301500,2026-12-16,En mantención,4
+DXVC-50,Camión simple,Mercedes-Benz,Atego 1726,2013,10700,45,4.1,Diésel,,False,BOD02,809514,2026-12-25,Operativo,13
+FFLW-39,Camión 3/4,Hyundai,HD78,2016,5400,22,6.9,Diésel,,False,BOD02,504882,2026-12-15,Operativo,10
+BDBK-55,Camión 3/4,Hyundai,HD78,2012,4200,22,6.9,Diésel,,False,BOD02,702655,2026-06-26,Operativo,14
+CLVS-92,Camión 3/4,Hyundai,HD78,2016,5400,22,6.2,Diésel,,True,BOD02,693147,2026-07-31,Operativo,10
+XSTB-36,Furgón,Mercedes-Benz,Sprinter,2025,1200,9,11.1,Diésel,,False,BOD02,93175,2026-06-24,Operativo,1
+HCXL-78,Furgón,Peugeot,Boxer,2019,1400,9,10.4,Diésel,,False,BOD02,423870,2026-08-14,Operativo,7
+RRZJ-55,Furgón,Peugeot,Boxer,2021,1400,9,10.2,Diésel,,True,BOD02,473445,2026-12-07,Operativo,5
+FPBD-38,Furgón,Mercedes-Benz,Sprinter,2022,1400,9,10.4,Diésel,,False,BOD02,344992,2026-07-20,Operativo,4
+RJGF-16,Camión simple,Mercedes-Benz,Atego 1726,2019,10900,45,4.9,Diésel,,False,BOD03,331380,2026-11-04,En mantención,7
+PGWZ-76,Camión 3/4,Chevrolet,NPR,2014,4700,22,6.4,Diésel,,False,BOD03,908600,2026-10-26,Operativo,12
+BFPW-74,Camión 3/4,Hyundai,HD78,2014,5000,22,6.8,Diésel,,False,BOD03,1036662,2026-11-13,Operativo,12
+FXYK-43,Camión 3/4,Mitsubishi,Canter,2017,4600,22,6.6,Diésel,,True,BOD03,437684,2026-10-28,Operativo,9
+ZLBZ-85,Furgón,Peugeot,Boxer,2025,1500,9,10.9,Diésel,,False,BOD03,122646,2026-10-20,En mantención,1
+HYPL-76,Furgón,Hyundai,H100,2017,1300,9,11.0,Diésel,,False,BOD03,517873,2026-08-03,Operativo,9
+XPWT-91,Furgón,Mercedes-Benz,Sprinter,2024,1200,9,10.6,Diésel,,True,BOD03,189285,2026-08-17,Operativo,2
+GTWK-36,Furgón,Mercedes-Benz,Sprinter,2017,1500,9,10.1,Diésel,,False,BOD03,431157,2026-07-12,Operativo,9
+FVCX-68,Camión simple,Mercedes-Benz,Atego 1726,2013,9900,45,3.9,Diésel,,False,BOD04,851121,2026-08-23,Operativo,13
+XZFS-37,Camión 3/4,Mitsubishi,Canter,2024,5500,22,6.9,Diésel,,False,BOD04,202645,2026-06-19,Operativo,2
+STWH-89,Camión 3/4,Mitsubishi,Canter,2015,4800,22,6.6,Diésel,,False,BOD04,1003283,2026-07-17,Operativo,11
+JZTV-48,Camión 3/4,Mitsubishi,Canter,2018,4000,22,7.1,Diésel,,True,BOD04,474444,2026-08-08,Operativo,8
+BXRJ-94,Furgón,Peugeot,Boxer,2019,1500,9,9.9,Diésel,,False,BOD04,454125,2026-10-22,Operativo,7
+JSYD-81,Furgón,Fiat,Ducato,2020,1400,9,11.2,Diésel,,False,BOD04,399730,2026-08-08,Operativo,6
+JPGX-42,Furgón,Fiat,Ducato,2021,1500,9,10.6,Diésel,,True,BOD04,206519,2026-07-05,Operativo,5
+HJST-75,Furgón,Hyundai,H100,2013,1300,9,9.3,Diésel,,False,BOD04,618124,2026-12-13,Operativo,13

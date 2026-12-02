@@ -1,0 +1,40 @@
+﻿id_ruta,id_bodega_origen,destino,region_destino,distancia_km,plazas_peaje,tipo_camino,peaje_total_clp,requiere_barcaza,costo_barcaza_clp,tiempo_estimado_hr
+RT001,BOD01,Puerto Montt (urbano),Los Lagos,10,0,Urbano,0,No,0,0.7
+RT002,BOD01,Alerce,Los Lagos,14,0,Urbano,0,No,0,0.9
+RT003,BOD01,Puerto Varas,Los Lagos,22,1,Autopista,7400,No,0,0.6
+RT004,BOD01,Llanquihue,Los Lagos,30,1,Autopista,7400,No,0,0.7
+RT005,BOD01,Frutillar,Los Lagos,48,1,Autopista,7400,No,0,0.9
+RT006,BOD01,Los Muermos,Los Lagos,60,0,Ruta secundaria,0,No,0,1.4
+RT007,BOD01,Fresia,Los Lagos,75,1,Ruta secundaria,7400,No,0,1.7
+RT008,BOD01,Maullín,Los Lagos,70,0,Ruta secundaria,0,No,0,1.6
+RT009,BOD01,Calbuco,Los Lagos,55,0,Ruta secundaria,0,No,0,1.3
+RT010,BOD01,Ancud,Los Lagos,90,1,Autopista + barcaza,7400,Sí,49000,3.0
+RT011,BOD01,Hornopirén,Los Lagos,110,0,Ripio + barcaza,0,Sí,34000,4.7
+RT012,BOD01,Chaitén,Los Lagos,210,0,Ripio + barcaza,0,Sí,35000,7.3
+RT013,BOD01,Futaleufú,Los Lagos,365,0,Ripio + barcaza,0,Sí,51000,11.4
+RT014,BOD01,Osorno (troncal),Los Lagos,105,2,Autopista,14800,No,0,1.7
+RT015,BOD01,Valdivia (troncal),Los Ríos,210,3,Autopista,22200,No,0,3.1
+RT016,BOD01,Castro (troncal),Los Lagos,185,1,Autopista + barcaza,7400,Sí,47000,4.3
+RT017,BOD01,Temuco,La Araucanía,355,4,Autopista,29600,No,0,5.0
+RT018,BOD02,Osorno (urbano),Los Lagos,8,0,Urbano,0,No,0,0.6
+RT019,BOD02,Purranque,Los Lagos,40,1,Autopista,7400,No,0,0.8
+RT020,BOD02,Río Negro,Los Lagos,35,1,Autopista,7400,No,0,0.8
+RT021,BOD02,San Pablo,Los Lagos,25,1,Autopista,7400,No,0,0.6
+RT022,BOD02,Entre Lagos,Los Lagos,50,0,Ruta secundaria,0,No,0,1.2
+RT023,BOD02,Puerto Octay,Los Lagos,50,0,Ruta secundaria,0,No,0,1.2
+RT024,BOD02,La Unión,Los Ríos,60,1,Autopista,7400,No,0,1.1
+RT025,BOD03,Castro (urbano),Los Lagos,7,0,Urbano,0,No,0,0.6
+RT026,BOD03,Dalcahue,Los Lagos,20,0,Ruta secundaria,0,No,0,0.7
+RT027,BOD03,Chonchi,Los Lagos,23,0,Ruta secundaria,0,No,0,0.7
+RT028,BOD03,Quellón,Los Lagos,95,0,Ruta secundaria,0,No,0,2.0
+RT029,BOD03,Quemchi,Los Lagos,60,0,Ruta secundaria,0,No,0,1.4
+RT030,BOD03,Achao,Los Lagos,45,0,Ripio + barcaza,0,Sí,54000,3.0
+RT031,BOD03,Queilén,Los Lagos,60,0,Ripio,0,No,0,1.9
+RT032,BOD04,Valdivia (urbano),Los Ríos,9,0,Urbano,0,No,0,0.7
+RT033,BOD04,Mariquina,Los Ríos,45,1,Autopista,7400,No,0,0.9
+RT034,BOD04,Lanco,Los Ríos,65,1,Autopista,7400,No,0,1.2
+RT035,BOD04,Los Lagos,Los Ríos,60,1,Autopista,7400,No,0,1.1
+RT036,BOD04,Paillaco,Los Ríos,45,1,Autopista,7400,No,0,0.9
+RT037,BOD04,Panguipulli,Los Ríos,115,1,Ruta secundaria,7400,No,0,2.4
+RT038,BOD04,Futrono,Los Ríos,90,0,Ruta secundaria,0,No,0,1.9
+RT039,BOD04,Corral,Los Ríos,60,0,Ruta secundaria,0,No,0,1.4

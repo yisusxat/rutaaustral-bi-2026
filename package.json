@@ -1,0 +1,9 @@
+{
+  "name": "rutaaustral-bi-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Presentación interactiva BI 2026 y análisis operacional - Transportes RutaAustral SpA (Duoc UC GAA1104)",
+  "scripts": {
+    "deploy": "cf deploy ./public"
+  }
+}
