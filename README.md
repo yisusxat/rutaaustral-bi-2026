@@ -2,6 +2,9 @@
 
 Proyecto de **Evaluación Final Transversal (GAA1104 — Big Data e Inteligencia de Negocios, Duoc UC)** para la Gerencia de Operaciones de **Transportes RutaAustral SpA** (Regiones de Los Lagos y Los Ríos, Chile).
 
+- **Presentación interactiva en vivo (Cloudflare Workers):** https://rutaaustral-bi-2026.wmms.workers.dev
+- **Repositorio GitHub:** https://github.com/yisusxat/rutaaustral-bi-2026
+
 ## Contenido del repositorio
 
 - `public/index.html` y `presentacion_rutaaustral.html` — Presentación ejecutiva interactiva en HTML5 (8 láminas cronometradas para 10 min, cronómetro en vivo, gráficos SVG interactivos, simulador de impacto 2027, modo oscuro/claro para proyector y guion oral).
